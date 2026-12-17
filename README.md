@@ -2,6 +2,16 @@
 
 [**简体中文**](#简体中文)
 
+## My top pick · [**Oligarchy**](https://github.com/ZhongTianyang0915/oligarchy)
+
+Oligarchy takes its name from *The Theory and Practice of Oligarchical Collectivism*. It works offline on Windows and Android.
+
+Write an idea in today’s journal and refine it later in a topic note. Both views show the same entry, and the date takes you back to its original context. You can also see whether today’s tasks fit the time you have and how much of a monthly bill falls in a given week.
+
+[**Download for Windows or Android**](https://github.com/ZhongTianyang0915/oligarchy/releases/latest) · [**Try the built-in demo**](https://github.com/ZhongTianyang0915/oligarchy#try-it-in-a-minute)
+
+---
+
 I build small Windows tools for problems I run into at my desk, from following several AI tasks at once to using a phone with a broken touchscreen.
 
 ![Six tool illustrations](assets/tools.svg)
@@ -20,6 +30,16 @@ I build small Windows tools for problems I run into at my desk, from following s
 Open a project for setup instructions and requirements. For a release, choose the packaged ZIP under **Assets** and extract it before running the launcher.
 
 ## 简体中文
+
+## 强烈推荐 · [**寡政（Oligarchy）**](https://github.com/ZhongTianyang0915/oligarchy#简体中文)
+
+寡政取名源于《寡头政治集体主义的理论与实践》，是一款可以在 Windows 和 Android 上离线使用的个人管理应用。
+
+今天在日记里记下一个想法，过几天在专题笔记里接着写。两处编辑的是同一条内容，点击日期就能回到当时的上下文。寡政还能帮你看清今天的任务是否排得下，以及这个月的话费有多少该算在本周。
+
+[**下载 Windows 或 Android 版**](https://github.com/ZhongTianyang0915/oligarchy/releases/latest) · [**体验内置演示**](https://github.com/ZhongTianyang0915/oligarchy#一分钟体验)
+
+---
 
 我为日常遇到的问题写 Windows 工具，比如同时跟进几个 AI 任务，或者在手机触控失灵后用电脑操作它。
 
