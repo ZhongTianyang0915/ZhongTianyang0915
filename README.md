@@ -2,7 +2,7 @@
 
 [**简体中文**](#简体中文)
 
-I’m Tianyang, a student at NJU. I build small Windows tools for problems I run into at my desk, from following several AI tasks at once to using a phone with a broken touchscreen.
+I build small Windows tools for problems I run into at my desk, from following several AI tasks at once to using a phone with a broken touchscreen.
 
 ![Six tool illustrations](assets/tools.svg)
 
@@ -21,7 +21,7 @@ Open a project for setup instructions and requirements. For a release, choose th
 
 ## 简体中文
 
-我是 Tianyang，南大在读。我为日常遇到的问题写 Windows 工具，比如同时跟进几个 AI 任务，或者在手机触控失灵后用电脑操作它。
+我为日常遇到的问题写 Windows 工具，比如同时跟进几个 AI 任务，或者在手机触控失灵后用电脑操作它。
 
 | 项目 | 使用场景 | 入口 |
 | :--- | :--- | :--- |
